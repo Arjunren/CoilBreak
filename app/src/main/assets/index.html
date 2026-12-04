@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#101722">
+<title>Coilbreak</title>
+<link rel="stylesheet" href="game.css">
+<script defer src="engine.js"></script>
+<script defer src="room.js"></script>
+<script defer src="view.js"></script>
+<script defer src="controls.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-label="3D arena"></canvas>
+<main id="menu"></main>
+<section id="versus" aria-label="Match lineup" hidden></section>
+<div id="notice" role="status" hidden></div>
+<section id="play" hidden aria-label="Match controls">
+  <header id="hud">
+    <div id="team0" class="team"></div>
+    <div id="clock"><div id="round"></div><strong id="time"></strong><div id="score"></div></div>
+    <div id="team1" class="team"></div>
+    <button id="pause" class="icon" aria-label="Match menu">Ⅱ</button>
+  </header>
+  <div id="markers" aria-hidden="true"></div>
+  <div id="callout" hidden></div>
+  <div id="tip" hidden></div>
+  <div id="joystick-zone"><div id="joystick" aria-label="Move">
+    <span class="stick-axis"></span><span id="stick"></span><span class="stick-label">MOVE</span>
+  </div></div>
+  <div id="moves">
+    <button data-move="target" id="target" class="move small" aria-label="Switch target">◎<small>TARGET</small></button>
+    <button data-move="dash" class="move small" aria-label="Dash">»<small>DASH</small></button>
+    <button data-move="jump" class="move small" aria-label="Jump">↑<small>JUMP</small></button>
+    <button data-move="guard" class="move small" aria-label="Guard">◇<small>GUARD</small></button>
+    <button data-move="left" class="move punch" aria-label="Left punch">L<small>PUNCH</small></button>
+    <button data-move="right" class="move punch" aria-label="Right punch">R<small>PUNCH</small></button>
+    <button data-move="special" id="special" class="move" aria-label="Special"><span id="meter">35%</span><small>SPECIAL</small></button>
+  </div>
+</section>
+</body>
+</html>
